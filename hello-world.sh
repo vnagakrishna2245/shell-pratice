@@ -1,1 +1,1 @@
-#chintu
+#!/bin/bash
